@@ -1,0 +1,6 @@
+@import "tailwindcss";
+
+body {
+  background-color: #f8fafc; /* Premium slate-50 light gray canvas background */
+  font-family: 'Inter', system-ui, -apple-system, sans-serif;
+}
